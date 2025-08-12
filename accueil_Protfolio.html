@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>  
+  <!--Navbar : le menu est cliquable mais le class logo n'est pac cliquable-->
+  <nav class="navbar">
+    <div class="logo"> MonPortfolio </div>
+     <a href="home.html" target="me">Home</a>
+     <a href="about.html" target="me">About</a>
+     <a href="work.html" target="me">Work</a>
+     <a href="resume.html"  target="me">Resume</a>
+     <a href="contact.html" target="me">Contact</a>
+  </nav>
+  <br>
+  <!--Main section composed of 2 sections (video and iframe to navigate through pages)-->
+  <main id="container">
+    <section class="AVideo">
+      <video src="avatar1.mp4" controls></video>
+    </section>
+    <section class="frame">
+      <iframe name="me" src="home.html"></iframe>
+    </section>
+  </main>
+  <!--Footor sans menu-->
+  <footer>
+    <p>&copy; 2025 MonPortfolio. </p>
+    <p>Tous droits réservés.</p>
+
+  </footer>
+</body>
+</html>

@@ -1,0 +1,68 @@
+/* Global style of the page */
+body {
+  margin: 0;
+  font-family: 'roboto';
+  background-color: #ffffff;
+  font-size: x-large;
+}
+
+/* Navbar css */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #F564A9;
+  padding: 15px 40px;
+}
+/* css for class logo*/
+.logo {
+  color: #090202;
+  font-size: 30px;
+  font-weight: bolder;
+}
+/* css for a link form class parent navbar : display inline*/
+.navbar > a {
+  text-decoration: none;
+  color: #060505;
+  font-size: 20px;
+  display: inline;
+  gap: 50px;
+}
+
+a:hover {
+  color: #a62247;
+}
+/*css to style video section*/
+video {
+  width: 100%;
+  max-width: 400px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+/*css to style iframe section*/
+iframe {
+  width: 100%;
+  height: 400px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+ }
+/*css to style vlayout (video + iframe) */
+#container {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 30px;
+  padding: 5px;
+}
+/*css styling for the iframe section to apply a double flex layout*/
+.frame {
+flex: 2;
+}
+/*css styling for the footer layout*/
+footer {
+  background-color: #FFF2EB;
+  color: #6b004b;
+  padding: 20px 40px;
+  text-align: center;
+  font-size: medium;
+}

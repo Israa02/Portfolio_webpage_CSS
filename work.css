@@ -1,0 +1,62 @@
+body {
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(135deg, #ffe0f0, #ffd6ec);
+  font-family: 'roboto';
+  color: #6b004b;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.container {
+  max-width: 1000px;
+  padding: 40px;
+  background-color: #fff0f7;
+  border-radius: 25px;
+  box-shadow: 0 10px 30px rgba(255, 105, 180, 0.25);
+  margin: 30px;
+  text-align: center;
+}
+
+h1 {
+  font-family: 'Pacifico', cursive;
+  font-size: 2.8em;
+  margin-bottom: 30px;
+  color: #d63384;
+}
+
+.experience {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #fff8fc;
+  border-radius: 15px;
+  overflow: hidden;
+}
+
+.experience th, .experience td {
+  padding: 20px;
+  text-align: left;
+  border-bottom: 1px solid #ffd6ec;
+}
+
+.experience th {
+  background-color: #ffc9e3;
+  color: #6b004b;
+  font-size: 18px;
+}
+
+.experience td ul {
+  padding-left: 20px;
+  margin: 0;
+}
+
+.experience td ul li {
+  margin-bottom: 5px;
+}
+
+.experience tbody tr:hover {
+  background-color: #ffeaf5;
+  transition: background-color 0.3s ease;
+}
